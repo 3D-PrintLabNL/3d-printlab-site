@@ -1,1 +1,89 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aanvraag & contact | 3D-PrintLab</title><meta name="description" content="Vraag een 3D-print aan en lever STL, STEP of 3MF aan."><meta name="theme-color" content="#070b11"><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/branding/03-alleen-logo-transparant.svg" sizes="any" type="image/svg+xml"></head><body><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><img class="brand-logo" src="assets/branding/02-logo-naast-tekst-transparant.svg" alt="3D-PrintLab" width="2280" height="660" decoding="async"></a><button class="menu-btn" aria-label="Menu openen">☰</button><nav class="nav-links"><a href="index.html" >Home</a><a href="diensten.html" >Diensten</a><a href="werkwijze.html" >Werkwijze</a><a href="portfolio.html" >Portfolio</a><a href="shop.html" >Shop</a><a href="contact.html" class="nav-cta active">Aanvraag doen</a></nav></div></header><main><section class="page-hero"><div class="container reveal"><span class="eyebrow">Contact</span><h1>Vertel ons wat je <span class="gradient-text">wilt laten maken.</span></h1><p>Hoe duidelijker de aanvraag, hoe sneller we printbaarheid en prijs kunnen beoordelen.</p></div></section><section class="section compact"><div class="container form-wrap"><aside class="contact-panel reveal"><span class="eyebrow">Aanvraag</span><h2>Wat hebben we nodig?</h2><p>Een modelbestand, gewenst aantal, materiaal/kleur en eventuele kritieke maten of gebruikseisen.</p><div class="contact-list"><div class="contact-item"><span>01</span><div><strong>Bestand</strong><span>STL, STEP of 3MF</span></div></div><div class="contact-item"><span>02</span><div><strong>Toepassing</strong><span>Waarvoor wordt het onderdeel gebruikt?</span></div></div><div class="contact-item"><span>03</span><div><strong>Materiaal / kleur</strong><span>PLA of PETG, plus voorkeur</span></div></div></div></aside><section class="form-panel reveal"><form id="quoteForm" method="post" enctype="multipart/form-data"><div class="form-grid"><div class="field"><label for="name">Naam</label><input id="name" name="naam" required></div><div class="field"><label for="email">E-mailadres</label><input id="email" type="email" name="email" required></div><div class="field"><label for="country">Land</label><select id="country" name="land"><option>Nederland</option><option>België</option></select></div><div class="field"><label for="qty">Aantal</label><input id="qty" name="aantal" type="number" min="1" value="1"></div><div class="field"><label for="material">Materiaal</label><select id="material" name="materiaal"><option>Advies gewenst</option><option>PLA</option><option>PETG</option><option>Anders / vraag</option></select></div><div class="field"><label for="color">Kleur</label><input id="color" name="kleur" placeholder="Bijv. zwart, wit, blauw"></div><div class="field full"><label for="details">Beschrijving / belangrijke eisen</label><textarea id="details" name="omschrijving" required></textarea></div><div class="field full"><label for="file">3D-bestand</label><div class="file-drop"><input class="file-input" data-filename-target="#filename" id="file" name="bestand" type="file" accept=".stl,.step,.stp,.3mf"><small id="filename">STL, STEP, STP of 3MF</small></div></div><div class="field full"><button class="btn btn-primary" type="submit">Aanvraag versturen →</button></div></div><div id="formAlert" class="alert info"></div><p class="form-note">Door een aanvraag te versturen ga je akkoord met verwerking van de gegevens om je aanvraag te beantwoorden.</p></form></section></div></section><section id="faq" class="section"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">FAQ</span><h2>Veelgestelde vragen.</h2></div></div><div class="faq"><div class="faq-item reveal"><button class="faq-btn">Welke bestanden accepteren jullie?<span>+</span></button><div class="faq-answer"><p>STL, STEP/STP en 3MF.</p></div></div><div class="faq-item reveal"><button class="faq-btn">Wat kost een maatwerkprint?<span>+</span></button><div class="faq-answer"><p>Dat hangt af van materiaal, formaat, printtijd, complexiteit en aantal.</p></div></div><div class="faq-item reveal"><button class="faq-btn">Verzenden jullie naar België?<span>+</span></button><div class="faq-answer"><p>Ja, voorlopig naar Nederland en België via beschikbare PostNL- of DHL-diensten.</p></div></div></div></div></section></main><footer><div class="container"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="index.html"><img class="brand-logo" src="assets/branding/02-logo-naast-tekst-transparant.svg" alt="3D-PrintLab" width="2280" height="660" decoding="async"></a><p>We printen losse onderdelen en kleine series in PLA en PETG. Verzending naar Nederland en België.</p></div><div class="footer-col"><strong>Navigatie</strong><a href="diensten.html">Diensten</a><a href="werkwijze.html">Werkwijze</a><a href="portfolio.html">Portfolio</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a></div><div class="footer-col"><strong>Informatie</strong><a href="privacy.html">Privacyverklaring</a><a href="voorwaarden.html">Algemene voorwaarden</a><a href="contact.html#faq">Veelgestelde vragen</a></div></div><div class="footer-bottom"><span>© <span data-year></span> 3D-PrintLab. Alle rechten voorbehouden.</span></div></div></footer><script src="assets/app.js"></script></body></html>
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="3D-PrintLab: een persoonlijk 3D-printproject met eigen ontwerpen voor huis en bureau, materiaalkeuze en 3D-prints.">
+<title>Algemeen contact | 3D-PrintLab</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; upgrade-insecure-requests"><meta name="referrer" content="no-referrer"><link rel="canonical" href="https://3d-printlab.nl/contact.html"><link rel="icon" type="image/svg+xml" href="assets/mark.svg"><meta property="og:site_name" content="3D-PrintLab"><meta property="og:type" content="website"><meta property="og:image" content="https://3d-printlab.nl/assets/home-hero.jpg"><meta property="og:title" content="Algemeen contact | 3D-PrintLab"><meta property="og:description" content="3D-PrintLab: een persoonlijk 3D-printproject met eigen ontwerpen voor huis en bureau, materiaalkeuze en 3D-prints."><meta property="og:url" content="https://3d-printlab.nl/contact.html"><meta property="og:image:alt" content="3D-PrintLab — illustratieve ontwerpvisualisatie"></head>
+<body id="home">
+<a class="skip" href="#inhoud">Naar inhoud</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="3D-PrintLab"></a>
+<nav id="nav" aria-label="Hoofdnavigatie"><a href="index.html">Home</a><a href="shop.html">Collecties</a><a href="printservice.html">3D-printen</a><a href="over-ons.html">Over ons</a><a href="contact.html" aria-current="page">Contact</a><a class="mobile-request" href="contact.html">Contact</a></nav>
+<div class="tools"><button class="icon" id="theme" type="button" aria-label="Donker thema inschakelen">☾</button><a class="button header-cta" href="contact.html">Contact</a><button class="icon menu" aria-controls="nav" aria-expanded="false" aria-label="Menu openen">☰</button></div>
+</div></header>
+
+<main id="inhoud" class="contact-page" tabindex="-1">
+ <section class="wrap section studio-grid contact-intro" aria-labelledby="contact-title">
+  <h1 id="contact-title" data-reveal>Contact</h1>
+  <div class="contact-intro-copy" data-reveal>
+   <p>Heb je een vraag over ons 3D-printproject of een ontwerp op deze website? Je kunt ons bereiken via info@3d-printlab.nl.</p>
+   
+   <figure class="studio-image contact-photo">
+    <img src="assets/contact-werkplaats.jpg" width="1672" height="941" alt="Laptop en een blauw geprint ontwerp op een houten werktafel" loading="lazy">
+    <figcaption class="image-note">Illustratief werkplaatsbeeld</figcaption>
+   </figure>
+  </div>
+  <div class="contact-card" data-reveal>
+   <h2 class="contact-icon-heading"> <svg class="step-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg><span>Algemeen contact</span></h2>
+   <a class="contact-email" href="mailto:info@3d-printlab.nl">info@3d-printlab.nl</a>
+   <p>Algemene vragen en contact.</p><h3>3D-printmogelijkheden</h3><a href="mailto:aanvragen@3d-printlab.nl" class="contact-email">aanvragen@3d-printlab.nl</a><p>Vragen over 3D-printmogelijkheden en toekomstige printprojecten.</p><h3>Volg 3D-PrintLab</h3>
+   <div class="footer-social">
+ <a href="https://www.facebook.com/profile.php?id=61596614013847" target="_blank" rel="noopener noreferrer" aria-label="3D-PrintLab op Facebook" title="Facebook"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 21v-8h2.8l.4-3H14V8.2c0-.9.3-1.5 1.6-1.5H17V4.1A17 17 0 0 0 14.7 4C12.4 4 11 5.4 11 8v2H8.5v3H11v8z"></path></svg></a>
+ <a href="https://www.instagram.com/3d_printlabnl/" target="_blank" rel="noopener noreferrer" aria-label="3D-PrintLab op Instagram" title="Instagram"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+ <a href="https://pin.it/f2yBEa4of" target="_blank" rel="noopener noreferrer" aria-label="3D-PrintLab op Pinterest" title="Pinterest"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.79-.01-1.75.2-2.61l1.29-5.46s-.32-.65-.32-1.61c0-1.51.88-2.63 1.97-2.63.93 0 1.38.69 1.38 1.53 0 .93-.59 2.32-.9 3.61-.25 1.08.54 1.97 1.61 1.97 1.93 0 3.42-2.03 3.42-4.97 0-2.6-1.86-4.42-4.53-4.42-3.08 0-4.89 2.31-4.89 4.7 0 .93.36 1.93.8 2.47.09.11.11.2.08.31l-.3 1.22c-.05.2-.16.24-.37.15-1.38-.65-2.25-2.67-2.25-4.3 0-3.5 2.54-6.72 7.33-6.72 3.85 0 6.84 2.74 6.84 6.41 0 3.82-2.41 6.9-5.75 6.9-1.12 0-2.17-.58-2.53-1.28l-.69 2.62c-.25.96-.93 2.17-1.39 2.9A10 10 0 1 0 12 2Z"></path></svg></a>
+</div>
+  </div>
+ </section>
+ <section class="studio-band" aria-labelledby="contact-options-title">
+  <div class="wrap section">
+   <div class="section-head" data-reveal><h2 id="contact-options-title">Waarover kun je contact opnemen?</h2></div>
+   <div class="contact-options">
+    <article class="contact-card" data-reveal>
+     <h3 class="contact-icon-heading"> <svg class="step-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4v10l-8 4-8-4V7l8-4Zm0 8 8-4m-8 4-8-4m8 4v10"></path></svg><span>Een vraag over het project</span></h3>
+     <p>Vragen over het ontwerpen, de techniek of een ontwerp op deze website zijn welkom.</p>
+     <a class="button outline" href="printservice.html">Lees over 3D-printen <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="contact-card" data-reveal>
+     <h3 class="contact-icon-heading"> <svg class="step-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 16-1 5 5-1L20 8l-4-4L4 16Zm10-10 4 4"></path></svg><span>Een vraag over de collecties</span></h3>
+     <p>In de collecties vind je onze eigen ontwerpideeën voor huis en bureau. Heb je een vraag over een ontwerp? Vermeld gerust welk ontwerp je bedoelt.</p>
+     <a class="button outline" href="shop.html">Bekijk de collecties <span aria-hidden="true">→</span></a>
+    </article>
+   </div>
+  </div>
+ </section>
+ <section class="wrap section" aria-labelledby="contact-mail-title">
+  <div class="section-head" data-reveal><h2 id="contact-mail-title">Wat zet je in je e-mail?</h2></div>
+  <div class="contact-options">
+   <article class="contact-card" data-reveal>
+    <h3 class="contact-icon-heading"> <svg class="step-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Zm0 0 9 4 9-4m-9 4v10"></path></svg><span>Een vraag over een ontwerp</span></h3>
+    <p>Heb je een vraag over een 3D-print of model? Vertel wat je wilt weten of waar je tegenaan loopt. We denken graag mee over de mogelijkheden.</p>
+    <a class="button outline" href="mailto:info@3d-printlab.nl">Stel een algemene vraag <span aria-hidden="true">→</span></a>
+   </article>
+   <article class="contact-card" data-reveal>
+    <h3 class="contact-icon-heading"> <svg class="step-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v5h4M10 12h5m-5 4h5"></path></svg><span>Een idee of toekomstig printproject</span></h3>
+    <p>Je bent welkom met vragen over dit project, 3D-prints en modellen. Voor vragen over printmogelijkheden of een toekomstig project kun je mailen naar aanvragen@3d-printlab.nl.</p>
+     <a class="button outline" href="mailto:aanvragen@3d-printlab.nl">Mail over je project <span aria-hidden="true">→</span></a>
+   </article>
+  </div>
+ </section>
+ <section class="studio-band" aria-labelledby="contact-faq-title">
+  <div class="wrap section">
+   <h2 id="contact-faq-title" data-reveal>Veelgestelde vragen over contact</h2>
+   <div class="faq-list" data-reveal>
+    
+    <details><summary>Waarvoor kun je mailen?</summary><p>Voor vragen over dit project, 3D-prints, modellen en mogelijkheden voor toekomstige printprojecten.</p></details>
+    <details><summary>Waar vind je informatie over je gegevens?</summary><p>In de <a href="privacy.html">privacyverklaring</a> lees je hoe websitebezoek en e-mail worden verwerkt en hoe je een privacyvraag kunt stellen.</p></details>
+   </div>
+  </div>
+ </section>
+</main>
+<footer class="site-footer" id="contact"><div class="wrap footer-grid"><div><a class="brand" href="index.html"><img src="assets/logo.svg" alt="3D-PrintLab" loading="lazy"></a><p>Een persoonlijk project met eigen 3D-ontwerpen.</p></div><div><h3>Verkennen</h3><a href="shop.html">Collecties</a><a href="printservice.html">3D-printen</a><a href="over-ons.html">Over ons</a><a href="contact.html">Contact</a></div><div><h3>Informatie</h3><a href="klantenservice.html">Over deze website</a><a href="privacy.html">Privacyverklaring</a><a href="voorwaarden.html">Over dit project</a></div><div><h3>Contact &amp; social media</h3><div class="footer-social">
+ <a href="mailto:info@3d-printlab.nl" aria-label="E-mail naar info@3d-printlab.nl" title="info@3d-printlab.nl"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg></a>
+ <a href="https://www.facebook.com/profile.php?id=61596614013847" target="_blank" rel="noopener noreferrer" aria-label="3D-PrintLab op Facebook" title="Facebook"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 21v-8h2.8l.4-3H14V8.2c0-.9.3-1.5 1.6-1.5H17V4.1A17 17 0 0 0 14.7 4C12.4 4 11 5.4 11 8v2H8.5v3H11v8z"></path></svg></a>
+ <a href="https://www.instagram.com/3d_printlabnl/" target="_blank" rel="noopener noreferrer" aria-label="3D-PrintLab op Instagram" title="Instagram"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+ <a href="https://pin.it/f2yBEa4of" target="_blank" rel="noopener noreferrer" aria-label="3D-PrintLab op Pinterest" title="Pinterest"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.79-.01-1.75.2-2.61l1.29-5.46s-.32-.65-.32-1.61c0-1.51.88-2.63 1.97-2.63.93 0 1.38.69 1.38 1.53 0 .93-.59 2.32-.9 3.61-.25 1.08.54 1.97 1.61 1.97 1.93 0 3.42-2.03 3.42-4.97 0-2.6-1.86-4.42-4.53-4.42-3.08 0-4.89 2.31-4.89 4.7 0 .93.36 1.93.8 2.47.09.11.11.2.08.31l-.3 1.22c-.05.2-.16.24-.37.15-1.38-.65-2.25-2.67-2.25-4.3 0-3.5 2.54-6.72 7.33-6.72 3.85 0 6.84 2.74 6.84 6.41 0 3.82-2.41 6.9-5.75 6.9-1.12 0-2.17-.58-2.53-1.28l-.69 2.62c-.25.96-.93 2.17-1.39 2.9A10 10 0 1 0 12 2Z"></path></svg></a>
+</div></div></div><div class="wrap footer-end"><span>3D-PrintLab</span><span>Een persoonlijk 3D-printproject</span></div></footer>
+</body>
+</html>
